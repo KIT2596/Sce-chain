@@ -1,0 +1,1 @@
+beian_query.exe -wx --chrome F:\AppStatic\Pt\Browser\Chrome-bin\chrome.exe --delay 3 --refresh-every 1 -l cpm.txt -o cpm.csv --resume
